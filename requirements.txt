@@ -1,0 +1,13 @@
+streamlit
+pandas
+numpy
+plotly
+openpyxl
+python-dotenv
+jupyter
+ipykernel
+matplotlib
+scipy
+nbformat
+reportlab
+kaleido

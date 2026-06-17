@@ -1,0 +1,998 @@
+:root {
+  --bg: #07111b;
+  --bg-soft: rgba(8, 21, 35, 0.82);
+  --panel: rgba(12, 27, 43, 0.74);
+  --panel-strong: rgba(9, 18, 30, 0.92);
+  --border: rgba(118, 189, 255, 0.12);
+  --text: #ecf4ff;
+  --muted: #8ea7c2;
+  --accent: #00d4ff;
+  --accent-2: #72ffa0;
+  --shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+  --radius: 18px;
+}
+
+html,
+body,
+[class*="css"] {
+  font-family: "Barlow", sans-serif;
+}
+
+.stApp {
+  background:
+    radial-gradient(circle at top left,
+      rgba(0,212,255,0.08),
+      transparent 28%),
+    radial-gradient(circle at bottom right,
+      rgba(114,255,160,0.08),
+      transparent 24%),
+    linear-gradient(
+      180deg,
+      #08111b 0%,
+      #030811 100%
+    );
+
+  color: var(--text);
+}
+
+[data-testid="stSidebar"] {
+  display: none;
+}
+
+.block-container {
+  padding-top: 2.3rem;
+  padding-bottom: 0.4rem;
+  max-width: 100%;
+}
+
+/* =====================================
+   PANEL BASE
+===================================== */
+
+.glass-panel {
+  background: linear-gradient(
+    180deg,
+    rgba(18,39,59,0.78),
+    rgba(8,21,35,0.90)
+  );
+
+  border: 1px solid var(--border);
+
+  border-radius: var(--radius);
+
+  box-shadow: var(--shadow);
+
+  backdrop-filter: blur(12px);
+}
+
+/* =====================================
+   TITULOS
+===================================== */
+
+.panel-title {
+
+  display: block;
+
+  width: 100%;
+
+  color: var(--text);
+
+  font-weight: 600;
+
+  font-size: 0.60rem;
+
+  letter-spacing: 0.06em;
+
+  margin-bottom: 0.25rem;
+
+  text-transform: uppercase;
+
+  white-space: nowrap;
+
+  text-align: center;
+}
+
+.eyebrow {
+
+  color: var(--accent);
+
+  font-size: 0.65rem;
+
+  font-weight: 600;
+
+  letter-spacing: 0.08em;
+
+  text-transform: uppercase;
+}
+
+.hero-title {
+  color: var(--accent);
+  font-size: 1.7rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  line-height: 1.05;
+  text-transform: uppercase;
+  margin-bottom: 0.28rem;
+}
+
+.section-hero-title {
+  color: var(--text);
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 0.2rem;
+}
+
+.map-title,
+.overlay-title {
+
+  color: var(--text);
+
+  font-size: 0.90rem;
+
+  font-weight: 600;
+
+  line-height: 1.15;
+}
+
+/* =====================================
+   PANELES
+===================================== */
+
+.top-title-panel,
+.logo-panel,
+.left-link-panel,
+.left-filter-panel,
+.right-map-panel,
+.right-chart-panel,
+.right-matrix-panel,
+.right-sheet-panel,
+.externo-sheet {
+
+  padding: 0.22rem;
+
+  margin-bottom: 0.10rem;
+
+  overflow: hidden;
+}
+
+/* =====================================
+   LOGO SEMA
+===================================== */
+
+.logo-panel {
+
+  display: flex;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 0.50rem;
+
+  min-height: 170px;
+}
+
+.logo-image {
+
+  width: 100%;
+
+  max-width: 95px;
+
+  height: auto;
+
+  object-fit: contain;
+}
+
+.logo-wrapper {
+  margin-top: 30px;
+}
+
+/* =====================================
+   ENLACES
+===================================== */
+
+.nav-link-button {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 0.40rem;
+
+  color: var(--text);
+
+  text-decoration: none;
+
+  padding: 0.45rem;
+
+  margin-bottom: 0.25rem;
+
+  border-radius: 10px;
+
+  background: rgba(255,255,255,0.03);
+
+  border: 1px solid rgba(255,255,255,0.04);
+
+  font-size: 0.65rem;
+}
+
+.nav-link-button:hover {
+
+  background: rgba(0,212,255,0.10);
+
+  border-color: rgba(0,212,255,0.25);
+}
+
+/* =====================================
+   MAPA
+===================================== */
+
+.map-stage-shell {
+
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  border: 1px solid rgba(118,189,255,0.12);
+
+  box-shadow: var(--shadow);
+}
+
+.st-key-sema_inline_chart_detecciones .js-plotly-plot,
+.st-key-sema_inline_chart_ocupacion .js-plotly-plot,
+.st-key-sema_inline_chart_detecciones .plot-container,
+.st-key-sema_inline_chart_ocupacion .plot-container {
+  height: 100% !important;
+}
+
+/* =====================================
+   OVERLAY
+===================================== */
+
+.overlay-panel {
+
+  position: fixed;
+
+  inset: 15% 20% 15% 20%;
+
+  z-index: 999;
+
+  padding: 1rem;
+}
+
+/* =====================================
+   BOTONES
+===================================== */
+
+.stButton > button {
+
+  width: 100%;
+
+  min-height: 34px !important;
+
+  height: 34px !important;
+
+  padding: 0.15rem !important;
+
+  border-radius: 8px !important;
+
+  font-size: 0.45rem !important;
+
+  border: 1px solid rgba(118,189,255,0.10);
+
+  background: rgba(255,255,255,0.04);
+
+  color: var(--text);
+}
+
+.stButton > button:hover {
+
+  border-color: rgba(0,212,255,0.30);
+
+  background: rgba(0,212,255,0.10);
+
+  color: white;
+}
+
+/* =====================================
+   INPUTS
+===================================== */
+
+.stDateInput label,
+.stTextInput label,
+.stCaption {
+
+  color: var(--muted);
+
+  font-size: 0.65rem;
+}
+
+/* =====================================
+   FILTROS
+===================================== */
+
+.left-filter-panel {
+
+  width: 100%;
+
+  max-width: 150px;
+
+  padding: 0.14rem 0.16rem;
+
+  min-height: auto;
+}
+
+/* etiquetas */
+
+.left-filter-panel label {
+
+  font-size: 0.55rem !important;
+
+  color: var(--muted) !important;
+
+  font-weight: 500 !important;
+}
+
+/* inputs */
+
+.left-filter-panel .stDateInput,
+.left-filter-panel .stTextInput,
+.left-filter-panel .stSelectbox {
+
+  width: 100%;
+
+  margin-bottom: 0.24rem;
+}
+
+/* cajas de entrada */
+
+.left-filter-panel input {
+
+  font-size: 0.70rem !important;
+
+  height: 32px !important;
+}
+
+/* selector fecha */
+
+.left-filter-panel [data-baseweb="input"] {
+
+  min-height: 32px !important;
+}
+
+/* titulo filtros */
+
+.filters-title {
+
+  color: var(--text);
+
+  font-size: 0.90rem;
+
+  font-weight: 600;
+
+  text-transform: uppercase;
+
+  letter-spacing: 0.06em;
+
+  text-align: center;
+
+  margin-top: 24px;
+
+  margin-bottom: 8px;
+}
+/* =====================================
+   FILTROS STREAMLIT
+===================================== */
+
+/* Etiquetas: Fecha inicio, Externo, etc. */
+
+.stDateInput label,
+.stTextInput label,
+.stSelectbox label {
+
+    font-size: 0.46rem !important;
+
+    color: var(--muted) !important;
+
+    font-weight: 500 !important;
+}
+
+/* Texto dentro de los inputs */
+
+.stDateInput input,
+.stTextInput input {
+
+    font-size: 0.60rem !important;
+}
+
+/* Altura de los controles */
+
+.stDateInput [data-baseweb="input"],
+.stTextInput [data-baseweb="input"] {
+
+    min-height: 25px !important;
+}
+
+.left-filter-panel [data-testid="stDateInput"],
+.left-filter-panel [data-testid="stSelectbox"] {
+  margin-bottom: 0.12rem !important;
+}
+
+.left-filter-panel [data-baseweb="select"] > div,
+.left-filter-panel [data-baseweb="input"] > div {
+  min-height: 30px !important;
+  height: 30px !important;
+}
+
+.left-filter-panel .stSelectbox div[role="combobox"] {
+  min-height: 30px !important;
+  padding-top: 0 !important;
+  padding-bottom: 0 !important;
+  font-size: 0.66rem !important;
+}
+
+.left-filter-panel .stDateInput input,
+.left-filter-panel .stSelectbox div[role="combobox"] p,
+.left-filter-panel .stSelectbox div[role="combobox"] span {
+  font-size: 0.66rem !important;
+}
+
+/* Selectbox y date input en dark */
+
+.left-filter-panel [data-baseweb="select"] > div,
+.left-filter-panel [data-baseweb="input"] > div,
+.left-filter-panel [data-baseweb="input"],
+.left-filter-panel div[role="combobox"],
+.left-filter-panel .stDateInput input,
+.left-filter-panel .stSelectbox div[data-baseweb="select"] * {
+  background: rgba(18,39,59,0.92) !important;
+  color: var(--text) !important;
+  border-color: rgba(118,189,255,0.16) !important;
+}
+
+.left-filter-panel .stSelectbox svg,
+.left-filter-panel .stDateInput svg {
+  fill: var(--text) !important;
+}
+
+div[data-baseweb="popover"] *,
+div[data-baseweb="select"] ul *,
+div[role="listbox"] * {
+  background: #102131 !important;
+  color: var(--text) !important;
+}
+
+div[role="option"] {
+  background: #102131 !important;
+  color: var(--text) !important;
+}
+
+div[role="option"]:hover {
+  background: rgba(0,212,255,0.12) !important;
+}
+
+/* =====================================
+   SCROLL
+===================================== */
+
+html,
+body,
+[data-testid="stAppViewContainer"] {
+
+  overflow-x: hidden;
+}
+
+/* =====================================
+   TITULO FLOTANTE DEL MAPA
+===================================== */
+
+.map-title-floating {
+
+  position: fixed;
+  top: 100px;
+  right: 210px;
+  width: 320px;
+  z-index: 900;
+  background: rgba(8,21,35,0.88);
+  border: 1px solid rgba(0,212,255,0.25);
+  border-radius: 14px;
+  padding: 10px 18px;
+  color: white;
+  font-size: 1.125rem;
+  font-weight: 700;
+  text-align: center;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.35);
+}
+
+/* =====================================
+   EXPANDIR ANCHO DASHBOARD
+===================================== */
+
+[data-testid="stAppViewContainer"] {
+
+    padding-left: 0px !important;
+
+    padding-right: 0px !important;
+}
+
+[data-testid="stMain"] {
+
+    padding-left: 0px !important;
+
+    padding-right: 0px !important;
+}
+
+/* =====================================
+   PANEL DERECHO
+===================================== */
+
+.right-map-panel,
+.right-chart-panel,
+.right-matrix-panel,
+.right-sheet-panel {
+
+    margin-top: 8px !important;
+}
+
+/* =====================================
+   BATTERY DASHBOARD
+===================================== */
+
+.control-shell {
+  min-height: 100vh;
+}
+
+.st-key-logo_panel,
+.st-key-left_links_panel,
+.st-key-battery_menu_panel,
+.st-key-battery_content_panel,
+.st-key-battery_action_panel,
+.st-key-top_title_panel {
+  background: linear-gradient(
+    180deg,
+    rgba(18,39,59,0.78),
+    rgba(8,21,35,0.90)
+  );
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(12px);
+  overflow: hidden;
+}
+
+.st-key-logo_panel,
+.st-key-battery_menu_panel,
+.st-key-top_title_panel,
+.st-key-battery_action_panel {
+  margin-top: 10px;
+}
+
+.st-key-logo_panel,
+.st-key-left_links_panel,
+.st-key-battery_menu_panel,
+.st-key-battery_content_panel,
+.st-key-battery_action_panel {
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.st-key-top_title_panel {
+  padding: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.st-key-battery_content_panel {
+  min-height: calc(100vh - 120px);
+}
+
+.st-key-logo_panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 220px;
+  padding: 1rem 0.75rem;
+}
+
+.st-key-logo_panel img {
+  max-width: 135px;
+  margin: 0 auto;
+}
+
+.st-key-left_links_panel {
+  min-height: 520px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.9rem;
+}
+
+.st-key-left_links_panel .stCaption {
+  text-align: center;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 0.45rem;
+}
+
+.st-key-battery_menu_panel {
+  min-height: 760px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  padding: 0 !important;
+}
+
+.st-key-battery_action_panel {
+  min-height: 760px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+  padding: 0 !important;
+}
+
+.st-key-battery_menu_panel .stCaption {
+  text-align: center;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.st-key-battery_menu_panel p strong {
+  display: block;
+  text-align: center;
+  color: var(--text);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.75rem;
+}
+
+.st-key-menu_region_top,
+.st-key-menu_region_middle,
+.st-key-menu_region_bottom {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.st-key-action_region_top,
+.st-key-action_region_bottom {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.st-key-action_region_top {
+  padding-bottom: 64px;
+}
+
+.st-key-action_region_bottom {
+  padding-top: 64px;
+}
+
+.st-key-menu_region_top {
+  padding-bottom: 64px;
+}
+
+.st-key-menu_region_middle {
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+.st-key-menu_region_bottom {
+  padding-top: 64px;
+}
+
+.st-key-menu_group_principal,
+.st-key-menu_group_ingreso_de_datos,
+.st-key-menu_group_resultados {
+  border-radius: 18px;
+  padding: 0.7rem 0.45rem 0.45rem;
+  background: linear-gradient(
+    180deg,
+    rgba(28, 49, 72, 0.55),
+    rgba(13, 25, 40, 0.88)
+  );
+  border: 1px solid rgba(118,189,255,0.12);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.20);
+  width: 100%;
+}
+
+.st-key-action_group_acciones,
+.st-key-action_group_limpiar {
+  border-radius: 18px;
+  padding: 0.7rem 0.45rem 0.45rem;
+  width: 100%;
+}
+
+.st-key-action_group_acciones {
+  background: linear-gradient(
+    180deg,
+    rgba(28, 49, 72, 0.55),
+    rgba(13, 25, 40, 0.88)
+  );
+  border: 1px solid rgba(118,189,255,0.12);
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.20);
+}
+
+.st-key-action_group_limpiar {
+  background: linear-gradient(
+    180deg,
+    rgba(14, 59, 104, 0.70),
+    rgba(6, 30, 58, 0.95)
+  );
+  border: 1px solid rgba(0, 166, 255, 0.28);
+  box-shadow: 0 12px 26px rgba(0, 91, 160, 0.18);
+}
+
+.st-key-action_group_acciones p strong,
+.st-key-action_group_limpiar p strong {
+  display: block;
+  text-align: center;
+  color: var(--text);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.75rem;
+}
+
+.st-key-action_group_limpiar .stButton > button {
+  background: rgba(0, 166, 255, 0.18);
+  border-color: rgba(0, 166, 255, 0.36);
+}
+
+.st-key-action_group_limpiar .stButton > button:hover {
+  background: rgba(0, 166, 255, 0.28);
+  border-color: rgba(114, 219, 255, 0.55);
+}
+
+.st-key-menu_group_principal {
+  margin-bottom: 0;
+}
+
+.st-key-menu_group_ingreso_de_datos {
+  margin: 0;
+}
+
+.st-key-menu_group_resultados {
+  margin-top: 0;
+}
+
+[data-testid="stVerticalBlock"] > .st-key-link_card_web_sema,
+[data-testid="stVerticalBlock"] > .st-key-link_card_detecciones,
+[data-testid="stVerticalBlock"] > .st-key-link_card_experience,
+[data-testid="stVerticalBlock"] > .st-key-link_card_suanet {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  flex: 1 1 0;
+  min-height: 104px;
+  padding: 0.75rem 0.35rem;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.025);
+  border: 1px solid rgba(118,189,255,0.08);
+}
+
+[data-testid="stVerticalBlock"] > .st-key-link_card_web_sema img,
+[data-testid="stVerticalBlock"] > .st-key-link_card_detecciones img,
+[data-testid="stVerticalBlock"] > .st-key-link_card_experience img,
+[data-testid="stVerticalBlock"] > .st-key-link_card_suanet img {
+  width: 100%;
+  max-width: 54px;
+  margin: 0 auto;
+}
+
+[data-testid="stVerticalBlock"] > .st-key-link_card_web_sema .stLinkButton,
+[data-testid="stVerticalBlock"] > .st-key-link_card_detecciones .stLinkButton,
+[data-testid="stVerticalBlock"] > .st-key-link_card_experience .stLinkButton,
+[data-testid="stVerticalBlock"] > .st-key-link_card_suanet .stLinkButton {
+  width: 100%;
+}
+
+[data-testid="stVerticalBlock"] > .st-key-link_card_web_sema .stLinkButton a,
+[data-testid="stVerticalBlock"] > .st-key-link_card_detecciones .stLinkButton a,
+[data-testid="stVerticalBlock"] > .st-key-link_card_experience .stLinkButton a,
+[data-testid="stVerticalBlock"] > .st-key-link_card_suanet .stLinkButton a {
+  min-height: 44px;
+  padding: 0.45rem 0.35rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  line-height: 1.15;
+  font-size: 0.6rem;
+  font-weight: 600;
+  color: var(--text);
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.metric-card {
+  border: 1px solid rgba(118, 189, 255, 0.14);
+  border-radius: 14px;
+  padding: 0.9rem 0.8rem;
+  background: rgba(255,255,255,0.03);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.03);
+  text-align: center;
+}
+
+.section-title {
+  color: var(--accent-2);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin: 0.35rem 0 0.6rem 0;
+}
+
+.small-muted {
+  color: var(--muted);
+  font-size: 0.72rem;
+  line-height: 1.4;
+}
+
+.plot-panel {
+  padding: 0.5rem;
+  border-radius: 14px;
+  background: rgba(4, 14, 24, 0.35);
+  border: 1px solid rgba(118, 189, 255, 0.1);
+}
+
+.logo-fallback {
+  width: 100%;
+  text-align: center;
+  padding: 1rem 0.2rem;
+}
+
+[data-testid="stPlotlyChart"] {
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.stDownloadButton > button {
+  width: 100%;
+  min-height: 34px !important;
+  height: 34px !important;
+  border-radius: 8px !important;
+  font-size: 0.55rem !important;
+  border: 1px solid rgba(118,189,255,0.12);
+  background: rgba(255,255,255,0.05);
+  color: var(--text);
+}
+
+.stTextArea textarea,
+.stNumberInput input,
+.stTextInput input,
+.stDateInput input,
+.stSelectbox div[role="combobox"] {
+  background: rgba(18,39,59,0.92) !important;
+  color: var(--text) !important;
+}
+
+.right-sheet-panel .stButton > button {
+  white-space: nowrap !important;
+  font-size: 0.34rem !important;
+  line-height: 1 !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  padding-left: 0.05rem !important;
+  padding-right: 0.05rem !important;
+}
+
+.right-sheet-panel .stButton > button p,
+.right-sheet-panel .stButton > button span,
+.right-sheet-panel .stButton > button div {
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+  font-size: 0.34rem !important;
+  line-height: 1 !important;
+}
+
+/* =====================================
+   ENLACES SEMA
+===================================== */
+
+/* Logo */
+
+.left-link-panel .stImage {
+
+    display: flex !important;
+
+    justify-content: center !important;
+
+    margin-bottom: -18px !important;
+
+    text-align: center;
+}
+
+/* Contenedor del link */
+
+[data-testid="stLinkButton"] {
+
+    display: flex !important;
+
+    justify-content: center !important;
+
+    margin-top: -18px !important;
+
+    margin-bottom: 2px !important;
+    
+    text-align: center;
+}
+
+/* Botón */
+
+[data-testid="stLinkButton"] a {
+
+    background: transparent !important;
+
+    border: none !important;
+
+    box-shadow: none !important;
+
+    padding: 0px !important;
+
+    min-height: 12px !important;
+
+    height: 12px !important;
+
+    width: auto !important;
+
+    min-width: auto !important;
+
+   text-align: center;
+}
+
+/* Texto */
+
+[data-testid="stLinkButton"] p {
+
+    font-size: 0.55rem !important;
+
+    font-weight: 600 !important;
+
+    line-height: 1 !important;
+
+    margin: 0px !important;
+
+    padding: 0px !important;
+
+    color: var(--muted) !important;
+
+    white-space: nowrap !important;
+    
+    text-align: center !important;
+
+    width: 100% !important;
+}
+/* Ajuste fino alineación enlaces */
+
+.left-link-panel {
+
+    position: relative;
+
+    left: 4px;
+}
+
+/* Hover */
+
+[data-testid="stLinkButton"]:hover p {
+
+    color: var(--accent) !important;
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Formulario de captura de baterías VRLA",
+  "type": "object",
+  "required": [
+    "fecha_hora",
+    "bateria_id",
+    "modelo",
+    "tipo_bateria",
+    "capacidad_nominal_ah",
+    "voltaje_nominal_v",
+    "tipo_ensayo",
+    "fase"
+  ],
+  "properties": {
+    "fecha_hora": {"type": "string", "format": "date-time"},
+    "operario": {"type": "string"},
+    "bateria_id": {"type": "string"},
+    "serial_bateria": {"type": "string"},
+    "marca": {"type": "string"},
+    "modelo": {"type": "string"},
+    "tipo_bateria": {"type": "string"},
+    "capacidad_nominal_ah": {"type": "number"},
+    "voltaje_nominal_v": {"type": "number"},
+    "tipo_ensayo": {"type": "string"},
+    "fase": {"type": "string"},
+    "tiempo_h": {"type": "number"},
+    "voltaje_v": {"type": "number"},
+    "corriente_a": {"type": "number"},
+    "temperatura_bateria_c": {"type": "number"},
+    "temperatura_ambiente_c": {"type": "number"},
+    "soc_pct": {"type": "number"},
+    "dod_pct": {"type": "number"},
+    "capacidad_pct": {"type": "number"},
+    "ciclos_acumulados": {"type": "number"},
+    "mes_almacenamiento": {"type": "number"},
+    "observacion": {"type": "string"}
+  }
+}

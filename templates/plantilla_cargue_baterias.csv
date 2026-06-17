@@ -1,0 +1,1 @@
+fecha_hora,bateria_id,serial_bateria,marca,modelo,tipo_bateria,capacidad_nominal_ah,voltaje_nominal_v,tipo_ensayo,fase,tiempo_h,voltaje_v,corriente_a,temperatura_bateria_c,temperatura_ambiente_c,soc_pct,dod_pct,capacidad_pct,ciclos_acumulados,mes_almacenamiento,observacion

@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+**pycache**/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Variables de entorno y credenciales
+.env
+.env.*
+*.key
+*.pem
+*.crt
+*.p12
+*.jsonl
+config/google-service-account.json
+
+# Datos locales
+outputs/
+exports/
+logs/
+*.log
+data/raw/
+data/processed/
+
+# Archivos temporales
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+
+htmlcov/
+
+# Build
+build/
+dist/
+*.egg-info/
